@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Riwayat Anak</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <h1>POSYANDU DIGITAL</h1>
+        <p>Cari data anak berdasarkan nama untuk melihat riwayat pertumbuhan.</p>
+    </header>
+
+    <main>
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Masukkan Nama...">
+            <button onclick="searchData()">Cari</button>
+        </div>
+
+        <div class="location-filter">
+            <select id="kabupaten-select" onchange="populateKecamatan()">
+                <option value="">Pilih Kabupaten</option>
+            </select>
+            <select id="kecamatan-select" onchange="populatePosyandu()">
+                <option value="">Pilih Kecamatan</option>
+            </select>
+            <select id="posyandu-select">
+                <option value="">Pilih Posyandu</option>
+            </select>
+        </div>
+
+        <div id="loading" class="hidden">
+            <p>Memuat data...</p>
+        </div>
+
+        <div id="results">
+            </div>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025. Semua Hak Cipta Dilindungi.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
